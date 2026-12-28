@@ -1,0 +1,5 @@
+*.bak
+*.csg
+*~
+.DS_Store
+build/
